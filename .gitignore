@@ -22,3 +22,6 @@ corpus/05_evaluation/*
 !corpus/05_evaluation/.gitkeep
 corpus/metadata/book_catalog.csv
 corpus/catalog.json
+
+# Git Auto Commit Generator learned data
+.git-auto-commit/
