@@ -35,7 +35,7 @@ Open the printed Vite address (normally `http://localhost:5173`). The web app us
 2. The API extracts embedded text and creates page-linked passages.
 3. A scanned PDF is marked `needs_ocr`; run OCR first, then re-ingest its text.
 4. Review/correct passages before approving them.
-5. Export approved passages to `corpus/training/continued_pretraining.jsonl`.
+5. Export approved passages to `corpus/04_training_data/continued_pretraining.jsonl`.
 6. Create reviewed conversational examples in `corpus/training/sft_chat.jsonl`.
 7. Use `training/train_lora.py` in a GPU environment for continued pretraining; keep raw PDFs and data private if required.
 

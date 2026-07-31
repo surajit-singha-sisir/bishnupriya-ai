@@ -2,7 +2,7 @@
 Run this on a CUDA GPU after creating reviewed JSONL text data.
 Example:
   python training/train_lora.py --model YOUR_MULTILINGUAL_BASE_MODEL \
-    --data corpus/training/continued_pretraining.jsonl --output checkpoints/bpy-cpt-v1
+    --data corpus/04_training_data/continued_pretraining.jsonl --output checkpoints/bpy-cpt-v1
 
 This is language adaptation on raw Bishnupriya text, NOT RAG and NOT chat SFT.
 Use a separate reviewed message dataset for instruction/chat fine-tuning afterwards.
@@ -15,7 +15,7 @@ from trl import SFTTrainer
 
 p=argparse.ArgumentParser()
 p.add_argument('--model', required=True, help='Compatible multilingual causal-language-model base')
-p.add_argument('--data', default='corpus/training/continued_pretraining.jsonl')
+p.add_argument('--data', default='corpus/04_training_data/continued_pretraining.jsonl')
 p.add_argument('--output', default='checkpoints/bpy-cpt-v1')
 p.add_argument('--epochs', type=float, default=1.0)
 a=p.parse_args()

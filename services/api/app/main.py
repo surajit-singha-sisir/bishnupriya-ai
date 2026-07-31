@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 ROOT = Path(__file__).resolve().parents[3]
 CORPUS = ROOT / "corpus"
-UPLOADS, PROCESSED = CORPUS / "uploads", CORPUS / "processed"
+UPLOADS, PROCESSED = CORPUS / "01_ocr_pdfs", CORPUS / "02_extracted_pages"
 CATALOG = CORPUS / "catalog.json"
 for folder in (UPLOADS, PROCESSED): folder.mkdir(parents=True, exist_ok=True)
 if not CATALOG.exists(): CATALOG.write_text("[]", encoding="utf-8")

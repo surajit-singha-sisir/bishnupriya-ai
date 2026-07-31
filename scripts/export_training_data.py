@@ -5,7 +5,7 @@ review table and export only human-approved passages.
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-processed=ROOT/'corpus'/'processed'; out=ROOT/'corpus'/'training'/'continued_pretraining.jsonl'
+processed=ROOT/'corpus'/'02_extracted_pages'; out=ROOT/'corpus'/'04_training_data'/'continued_pretraining.jsonl'
 out.parent.mkdir(parents=True, exist_ok=True)
 count=0
 with out.open('w',encoding='utf-8') as f:
