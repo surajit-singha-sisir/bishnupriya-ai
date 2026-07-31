@@ -8,20 +8,20 @@ __pycache__/
 
 # Personal source books, OCR output, annotations and training material
 # Keep directory placeholders, examples and templates only.
-# corpus/00_original_books/*
-# !corpus/00_original_books/.gitkeep
-# corpus/01_ocr_pdfs/*
-# !corpus/01_ocr_pdfs/.gitkeep
-# corpus/02_extracted_pages/*
-# !corpus/02_extracted_pages/.gitkeep
-# corpus/03_reviewed_text/*
-# !corpus/03_reviewed_text/.gitkeep
-# corpus/04_training_data/*
-# !corpus/04_training_data/*.example.jsonl
-# corpus/05_evaluation/*
-# !corpus/05_evaluation/.gitkeep
-# corpus/metadata/book_catalog.csv
-# corpus/catalog.json
+corpus/00_original_books/*
+!corpus/00_original_books/.gitkeep
+corpus/01_ocr_pdfs/*
+!corpus/01_ocr_pdfs/.gitkeep
+corpus/02_extracted_pages/*
+!corpus/02_extracted_pages/.gitkeep
+corpus/03_reviewed_text/*
+!corpus/03_reviewed_text/.gitkeep
+corpus/04_training_data/*
+!corpus/04_training_data/*.example.jsonl
+corpus/05_evaluation/*
+!corpus/05_evaluation/.gitkeep
+corpus/metadata/book_catalog.csv
+corpus/catalog.json
 
 # Git Auto Commit Generator learned data
 .git-auto-commit/
