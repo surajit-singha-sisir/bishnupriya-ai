@@ -1,0 +1,10 @@
+apps/web/node_modules/
+apps/web/.vite/
+services/api/.venv/
+__pycache__/
+*.pyc
+corpus/uploads/*
+!corpus/uploads/.gitkeep
+corpus/processed/*
+!corpus/processed/.gitkeep
+corpus/catalog.json
