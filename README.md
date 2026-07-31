@@ -45,3 +45,13 @@ Open the printed Vite address (normally `http://localhost:5173`). The web app us
 - Only train on material you have permission to use.
 - Fine-tuning should be evaluated by fluent Bishnupriya Manipuri speakers.
 - Hugging Face Spaces are good for the eventual private chat interface. Train models on a GPU environment, then upload a private model/adaptor repository.
+
+## OCR milestone
+
+The API now has a local OCR endpoint for scanned PDFs:
+
+```bash
+POST /documents/{document_id}/ocr?language=ben+eng
+```
+
+It renders each page at 300 DPI and runs Tesseract. The supplied API Dockerfile installs `tesseract-ocr-ben` and `tesseract-ocr-eng`. `ben` is a starting point for Bengali-script Bishnupriya material; it is not a Bishnupriya-specific OCR model. Every OCR result must be reviewed before it is exported for model training.
